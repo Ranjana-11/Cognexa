@@ -1,0 +1,35 @@
+*{
+/* color: #ececec; */
+font-family: Roboto, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+body{
+  margin: 0;
+  padding: 0;
+}
+/* .app{
+  background-color: #212121;
+  display: flex;
+} */
+
+.dark {
+  --bg-primary: #212121;
+  --bg-secondary: #171717;
+  --input-bg: #303030;
+  --text-primary: white;
+  --text-secondary: #b4b4b4;
+}
+
+.light {
+  --bg-primary: white;
+  --bg-secondary: #f5f5f5;
+  --input-bg: white;
+  --text-primary: black;
+  --text-secondary: #555;
+}
+
+.app{
+  display: flex;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+}
